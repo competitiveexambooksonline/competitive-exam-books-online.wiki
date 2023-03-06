@@ -1,0 +1,1 @@
+Online competitive exams are a convenient and flexible option for students and professionals who are preparing for exams. They offer a range of benefits, including cost-effectiveness, immediate feedback, and the ability to take from anywhere with an internet connection.
